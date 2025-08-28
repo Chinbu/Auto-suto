@@ -1,0 +1,15 @@
+aiogram
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+aiosqlite
+redis
+alembic
+python-dotenv
+requests
+python-jose[cryptography]
+passlib[bcrypt]
+Jinja2
+Babel
+gunicorn

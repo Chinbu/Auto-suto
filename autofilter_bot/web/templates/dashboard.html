@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+  <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+    <h1 class="h2">Dashboard</h1>
+    <div class="btn-toolbar mb-2 mb-md-0">
+      <div class="btn-group me-2">
+        <a href="/export/payments.csv" class="btn btn-sm btn-outline-secondary">Export Payment History</a>
+      </div>
+    </div>
+  </div>
+
+  <p>Welcome back, <b>{{ username }}</b>!</p>
+
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card text-white bg-primary mb-3">
+        <div class="card-header">Total Users</div>
+        <div class="card-body">
+          <h5 class="card-title">{{ total_users }}</h5>
+          <p class="card-text">Total registered users.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card text-white bg-success mb-3">
+        <div class="card-header">Premium Users</div>
+        <div class="card-body">
+          <h5 class="card-title">{{ premium_users }}</h5>
+          <p class="card-text">Currently active premium subscribers.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card text-white bg-info mb-3">
+        <div class="card-header">Total Files</div>
+        <div class="card-body">
+          <h5 class="card-title">{{ total_files }}</h5>
+          <p class="card-text">Total confirmed files in the database.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="mt-4">Recent Activity</h2>
+  <p><i>(Recent activity log will be displayed here)</i></p>
+
+{% endblock %}
